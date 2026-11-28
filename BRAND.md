@@ -44,6 +44,7 @@ Always Ember Gold, always in the seal, never resized outside the seal.
 
 - One subject per icon. If you need two ideas, pick the one a player would search for.
 - Drawn in a 100x100 box in `assets/glyphs/<Mod>.svg`, self-contained (any gradients defined inside the file).
+- Prefix gradient and other IDs with the mod name (`dvergrheadlamp-glow`): the icon builder defines its own `glow` and `bronze`, and a glyph reusing one replaces the tile's.
 - Flat or lightly shaded. No glossy highlights beyond a single small glint.
 - Dark outline in Bronze Dark or a darker shade of the fill, about 2 units wide.
 - One accent colour. Everything else is wood, bronze or umber tones.
